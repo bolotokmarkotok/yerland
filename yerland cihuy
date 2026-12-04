@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Landing Page</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+  </head>
+
+  <body>
+    <!-- Navbar/Navigasi -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light py-3 fixed-top">
+      <div class="container">
+        <a href="#" class="navbar-brand d-flex align-items-center gap-2">
+          <img
+            src="logospiderman.jpeg"
+            alt="Logo Spider-Man"
+            width="40"
+            height="40"
+          >
+          <b>Landing Page</b>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+          aria-controls="navmenu"
+          aria-expanded="false"
+          aria-label="Tampilkan navigasi"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Penutup Navbar/Navigasi -->
+
+    <!-- Header -->
+    <section class="mt-5 py-5 text-center text-sm-start bg-light">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between gap-4">
+          <div>
+            <h1 class="h1">
+              <span style="color: green">Um,</span> I'm Peter Parker
+            </h1>
+
+            <p class="lead">
+              I lost... I lost Gwen, my... she was my Mj. I couldn't save her.
+            </p>
+
+            <a
+              href="https://www.marvel.com/characters/spider-man-peter-parker/"
+              class="btn btn-success"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              The Amazing Spider-Man
+            </a>
+          </div>
+
+          <img
+            src="spider-man.jpeg"
+            class="img-fluid w-50 d-none d-sm-block"
+            alt="Peter Parker Spider-Man poster"
+          >
+        </div>
+      </div>
+    </section>
+    <!-- Penutup Header -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+  </body>
+</html>
